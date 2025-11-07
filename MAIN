@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtoxGPT</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1e1e1e;
+      color: #f5f5f5;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #4caf50;
+    }
+    input, button {
+      padding: 10px;
+      margin: 5px;
+      border-radius: 5px;
+      border: none;
+    }
+    input {
+      width: 300px;
+    }
+    #response {
+      margin-top: 20px;
+      text-align: left;
+      background-color: #2e2e2e;
+      padding: 20px;
+      border-radius: 5px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>AtoxGPT</h1>
+  <p>Deine KI für Programmieren und Codeschreiben!</p>
+  
+  <input type="text" id="userInput" placeholder="Schreibe hier deine Frage...">
+  <button onclick="sendQuestion()">Frage stellen</button>
+  
+  <div id="response"></div>
+  
+  <script>
+    function sendQuestion() {
+      const input = document.getElementById('userInput').value;
+      const responseDiv = document.getElementById('response');
+      if(input.trim() === "") {
+        responseDiv.innerHTML = "<p>Bitte eine Frage eingeben.</p>";
+        return;
+      }
+      // Platzhalter für echte AI-Logik
+      responseDiv.innerHTML = `<p><strong>Du:</strong> ${input}</p>
+                               <p><strong>AtoxGPT:</strong> Hier würde die Antwort von AtoxGPT stehen.</p>`;
+      document.getElementById('userInput').value = "";
+    }
+  </script>
+</body>
+</html>
